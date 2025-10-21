@@ -1,1 +1,1 @@
-# 24_Nguy-n_Xu-n_Ho-ng_bai_tap
+# 24_Nguyen_Xuan_Hoang_bai_tap
